@@ -1,0 +1,218 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="navbar"> 
+      <!-- Logo -->
+      <div class="nav-logo border">
+        <div class="logo"></div>
+      </div>
+
+      <!-- Address -->
+      <div class="nav-address border">
+        <div class="address-first">
+          <p>Deliver to</p>
+        </div>
+        <div class="add-icon">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="address-second">
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="nav-search border">
+        <select class="search-select">
+          <option>All</option>
+        </select>
+        <input placeholder="Search Amazon Clone" class="search-input">
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+
+      <!-- Sign in -->
+      <div class="nav-signin border">
+        <p><span>Hello, Sign in</span></p>
+        <p class="nav-second">Accounts & Lists</p> 
+      </div>
+
+      <!-- Returns -->
+      <div class="nav-return border">
+        <p><span>Returns</span></p>
+        <p class="nav-second">& Orders</p> 
+      </div>
+
+      <!-- Cart with Badge -->
+      <div class="nav-cart border">
+        <i class="fa fa-shopping-cart cart-logo"></i>
+        <span class="cart-badge">0</span>
+        <p class="cart">Cart</p>
+      </div>
+    </div>
+
+    <!-- Panel -->
+    <div class="panel">
+      <div class="panel-all">
+        <i class="fa-solid fa-bars"></i>
+        All
+      </div>
+      <div class="panel-ops"> 
+        <p>Today's Deal</p>
+        <p>Registry</p>
+        <p>Prime Video</p>
+        <p>Gift Cards</p>
+        <p>Customer Service</p>
+        <p>Sell</p>
+      </div>
+      <div class="panel-deals border">
+        Shop deals in Electronics
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <div class="hero-message">
+      You are on Amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. 
+      <a href="#">Click here to go to amazon.in</a>
+    </div>
+  </div>
+
+  <!-- Shop Section -->
+  <div class="shop-section">
+    <!-- Box 1 -->
+    <div class="box box-home" data-index="0">
+      <h2>Home essentials</h2>
+      <div class="box-img" style="background-image: url('home1.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="box box-gaming" data-index="1">
+      <h2>Gaming Accessories</h2>
+      <div class="gaming-img" style="background-image: url('gaming4.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box box-shoes" data-index="2">
+      <h2>Shoes</h2>
+      <div class="shoe-img" style="background-image: url('fashion4.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 4 -->
+    <div class="box box-fashion" data-index="3">
+      <h2>Fashion</h2>
+      <div class="fashion-img" style="background-image: url('fashion3.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 5 -->
+    <div class="box box-kitchen" data-index="4">
+      <h2>Kitchen appliances</h2>
+      <div class="box-img" style="background-image: url('kitchen2.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 6 -->
+    <div class="box box-newgaming" data-index="5">
+      <h2>Gaming Accessories</h2>
+      <div class="gaming-img" style="background-image: url('new1.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 7 -->
+    <div class="box box-clothes" data-index="6">
+      <h2>Clothes</h2>
+      <div class="shoe-img" style="background-image: url('fashion2.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- Box 8 -->
+    <div class="box box-refresh" data-index="7">
+      <h2>Refresh</h2>
+      <div class="fashion-img" style="background-image: url('refresg1.jpg');"></div>
+      <p>See more</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Hidden Cart Page -->
+  <div id="cart-page" style="display:none; padding:20px; background:#fff;"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-panel1">
+      Back to top
+    </div>
+    <div class="foot-panel2">
+      <div class="foot-content">
+        <p><b>Get to Know Us</b></p>
+        <p>Careers</p>           
+        <p>Blog</p>
+        <p>About Amazon</p>
+        <p>Investor Relations</p>
+        <p>Amazon Devices</p>
+        <p>Amazon Science</p>
+      </div>
+      <div class="foot-content2">
+        <p><b>Make Money with Us</b></p>
+        <p>Sell products on Amazon</p>
+        <p>Sell on Amazon Business</p>
+        <p>Sell apps on Amazon</p>
+        <p>Become an Affiliate</p>
+      </div>
+      <div class="foot-content3">
+        <p><b>Amazon Payment</b></p>
+        <p>Amazon Business Card</p>
+        <p>Shop with Points</p>
+        <p>Reload Balance</p>
+        <p>Amazon Currency Converter</p>
+      </div>
+      <div class="foot-content4">
+        <p><b>Let Us Help You</b></p>
+        <p>Amazon and COVID-19</p>
+        <p>Your Account</p>
+        <p>Shipping Rates & Policies</p>
+        <p>Returns & Replacements</p>
+      </div>
+    </div>
+    <div class="foot-panel3">
+      <div class="foot-logo"></div>
+    </div>
+    <div class="foot-panel4">
+      <div class="page">
+        <p>Conditions of Use</p>
+        <p>Privacy Policy</p>
+        <p>Consumer Health Data and Privacy</p>
+      </div>
+      <div class="copy-right">
+        © 1996-2025, Amazon.com, Inc. or its affiliates
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="amazon.js"></script>
+</body>
+</html>
